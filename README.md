@@ -197,7 +197,7 @@ cd ~/nongps_pro/mavlink-udp-proxy
 * Robotics researchers
 * Drone engineers
 * Students working on GPS-denied navigation
-* Developers experimenting with OAK-D–based VIO pipelines
+* Developers experimenting with OAK-D based VIO pipelines
 
 ## License & Attribution
 
